@@ -1,0 +1,65 @@
+🔍 Enquiry (Detailed)
+
+1.
+Hello Team,
+I recently came across your platform while searching for tools to manage my workflow more efficiently. I’m quite interested in understanding how your pricing structure works, especially the differences between the basic and premium plans. Could you also let me know if there is a free trial available so I can test the features before committing? Additionally, do you offer any discounts for students or long-term subscriptions?
+Looking forward to your response.
+
+2.
+Hi,
+I am currently evaluating different software solutions for my company and wanted to gather more information about your product. Specifically, I would like to know whether your platform supports integration with third-party tools such as Google Workspace, Slack, or any CRM systems. It would also be helpful if you could share documentation or a demo link.
+Thanks in advance.
+
+😠 Complaint (Detailed)
+
+1.
+Hello Support,
+I am writing to express my frustration regarding the issues I’ve been facing with your application. For the past three days, I have been unable to log in to my account, and every time I try, the app either crashes or shows an error message. This is severely affecting my work, and I expected better reliability from your service. Please investigate this issue urgently and provide a resolution at the earliest.
+
+2.
+Hi Team,
+I noticed that I have been charged twice for my subscription this month, which is completely unacceptable. I only authorized a single payment, yet two transactions have been deducted from my account. I request you to look into this matter immediately and process a refund for the extra charge. Kindly confirm once the issue has been resolved.
+
+📝 Request (Detailed)
+
+1.
+Hello,
+I would like to request the cancellation of my current subscription plan. Please ensure that the cancellation takes effect at the end of the ongoing billing cycle and that no further charges are applied to my account. Also, I would appreciate it if you could send me a confirmation email once the process is completed.
+
+2.
+Hi Support Team,
+I am currently unable to access my account as I seem to have forgotten my password. I tried using the “Forgot Password” option, but I did not receive any reset link. Could you please assist me in resetting my password or guide me through the process to regain access to my account as soon as possible?
+
+💳 Payment (Detailed)
+
+1.
+Hello,
+I have successfully completed the payment for my subscription using my debit card earlier today. However, I have not yet received any confirmation email or invoice. Could you please verify whether the payment has been received on your end and share the receipt for my records?
+
+2.
+Hi,
+I attempted to make a payment for my subscription, but the transaction failed due to an issue with my card. I would like to know if there are alternative payment methods available, such as UPI, net banking, or wallets. Please guide me on how to proceed so I can complete the payment successfully.
+
+🔁 Follow-up (Detailed)
+
+1.
+Hello,
+I am writing to follow up on my previous email regarding the login issue I reported last week. I haven’t received any updates so far, and the problem still persists. This is causing inconvenience in my daily work, so I would appreciate it if you could provide a status update and let me know when I can expect a resolution.
+
+2.
+Hi Team,
+I wanted to check in on the support ticket I raised a few days ago about the billing discrepancy. Since I have not yet heard back from your team, I would like to know the current progress on this issue. Kindly update me at the earliest.
+
+🔀 Mixed / Real-World Hard Cases (Very Important)
+
+1.
+Hello,
+I tried making a payment yesterday, but the transaction failed twice, and I am unsure whether the amount has been deducted from my account. I also haven’t received any confirmation yet. Could you please check the status and let me know if I need to attempt the payment again?
+
+2.
+Hi,
+I had previously requested a password reset, but I haven’t received any response yet. I am still locked out of my account, which is quite frustrating. Please look into this issue and help me regain access as soon as possible.
+
+3.
+Hello Team,
+I noticed an unexpected charge on my account this month, and I would like to understand why this has happened. If this is a mistake, please initiate a refund and ensure that such issues do not occur again in the future.
