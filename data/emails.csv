@@ -1,151 +1,151 @@
 email_text,label
-I'm very disappointed with the recent update.,complaint
-My account was charged twice by mistake.,complaint
-Please cancel my subscription.,request
-Can you reset my password?,request
-How can I update my payment method?,payment
-This software is full of bugs.,complaint
-Can you reset my password?,request
-I just paid my bill online. [Ref: 9681],payment
-Any updates on the ticket I submitted?,follow-up
-Just checking in on my previous email. [Ref: 5049],follow-up
-Can you reset my password?,request
-Here is the receipt for the transaction. [Ref: 2725],payment
-The payment failed due to insufficient funds.,payment
-I'm very disappointed with the recent update.,complaint
-Any updates on the ticket I submitted?,follow-up
-Can you reset my password?,request
-Please send me the invoice for last month.,request
-How does the integration work? [Ref: 6577],enquiry
-What are the features of the premium plan?,enquiry
-Where can I find the documentation? [Ref: 8851],enquiry
-I'm very disappointed with the recent update.,complaint
-Can you tell me more about your pricing?,enquiry
-My account was charged twice by mistake. [Ref: 2602],complaint
-Just checking in on my previous email. [Ref: 4968],follow-up
-I just paid my bill online. [Ref: 2745],payment
 My credit card is expiring soon.,payment
-How does the integration work? [Ref: 7211],enquiry
-The service is completely down for me. [Ref: 1689],complaint
+I am following up regarding the bug report.,follow-up
+This software is full of bugs.,complaint
+Is there a free trial available?,enquiry
+Can you reset my password? [Ref: 1341],request
+The app keeps crashing on startup.,complaint
+How does the integration work? [Ref: 4434],enquiry
+Can you reset my password? [Ref: 8328],request
+Can you tell me more about your pricing?,enquiry
+I'm very disappointed with the recent update.,complaint
+I need an extension on my trial period.,request
+I have been waiting for a response for days. [Ref: 9342],complaint
+Any updates on the ticket I submitted? [Ref: 3682],follow-up
+Can you reset my password? [Ref: 5025],request
+When can I expect a resolution? [Ref: 9112],follow-up
+Just checking in on my previous email.,follow-up
+Is there a free trial available?,enquiry
+Still waiting to hear back from you.,follow-up
+This software is full of bugs. [Ref: 7679],complaint
+Can you reset my password?,request
+My credit card is expiring soon.,payment
 I just paid my bill online.,payment
-Did you receive my last message?,follow-up
-Just checking in on my previous email. [Ref: 3229],follow-up
+This software is full of bugs. [Ref: 8518],complaint
+Is there a free trial available?,enquiry
+Please cancel my subscription. [Ref: 8053],request
+Where can I find the documentation? [Ref: 5374],enquiry
+Can you tell me more about your pricing?,enquiry
+My credit card is expiring soon. [Ref: 8159],payment
+I need an extension on my trial period. [Ref: 3798],request
+Is there a free trial available? [Ref: 3622],enquiry
+Please send me the invoice for last month.,request
+I am following up regarding the bug report.,follow-up
+My account was charged twice by mistake.,complaint
+Has my recent payment been processed?,payment
+Is there a free trial available?,enquiry
+Is there a free trial available? [Ref: 8896],enquiry
+I just paid my bill online. [Ref: 7040],payment
+I have been waiting for a response for days. [Ref: 8236],complaint
+How does the integration work? [Ref: 7573],enquiry
+Do you offer discounts for students? [Ref: 8096],enquiry
+I would like to request a feature. [Ref: 7569],request
+I would like to request a feature.,request
+The payment failed due to insufficient funds. [Ref: 6021],payment
+My account was charged twice by mistake.,complaint
+My credit card is expiring soon. [Ref: 1243],payment
+Do you offer discounts for students? [Ref: 2746],enquiry
+Any updates on the ticket I submitted? [Ref: 3006],follow-up
+When can I expect a resolution? [Ref: 8275],follow-up
+What are the features of the premium plan? [Ref: 3931],enquiry
+What are the features of the premium plan?,enquiry
+I would like to request a feature. [Ref: 5200],request
+The payment failed due to insufficient funds. [Ref: 1771],payment
+The app keeps crashing on startup.,complaint
+The app keeps crashing on startup.,complaint
+I just paid my bill online. [Ref: 4208],payment
+How can I update my payment method? [Ref: 7200],payment
+How can I update my payment method? [Ref: 9592],payment
 Is there a free trial available?,enquiry
 Do you offer discounts for students?,enquiry
-The payment failed due to insufficient funds. [Ref: 4267],payment
-The payment failed due to insufficient funds.,payment
-Please send me the invoice for last month.,request
-The app keeps crashing on startup. [Ref: 5255],complaint
-I am following up regarding the bug report. [Ref: 3844],follow-up
-Please cancel my subscription. [Ref: 3738],request
-Here is the receipt for the transaction.,payment
-The payment failed due to insufficient funds.,payment
-I just paid my bill online. [Ref: 2453],payment
-I would like to request a feature.,request
-The payment failed due to insufficient funds. [Ref: 7614],payment
-My credit card is expiring soon. [Ref: 8040],payment
-How can I update my payment method?,payment
-I have been waiting for a response for days.,complaint
-Could you update my billing address?,request
-This software is full of bugs. [Ref: 4910],complaint
-How does the integration work?,enquiry
-My account was charged twice by mistake. [Ref: 3531],complaint
-How can I update my payment method? [Ref: 6647],payment
-I would like to request a feature.,request
-I have been waiting for a response for days. [Ref: 9578],complaint
-Any updates on the ticket I submitted? [Ref: 9875],follow-up
-How can I update my payment method?,payment
-When can I expect a resolution? [Ref: 3629],follow-up
-What are the features of the premium plan? [Ref: 7200],enquiry
-Did you receive my last message?,follow-up
-Just checking in on my previous email.,follow-up
-The service is completely down for me.,complaint
-My credit card is expiring soon. [Ref: 4540],payment
-Please send me the invoice for last month.,request
-Where can I find the documentation?,enquiry
-Please send me the invoice for last month.,request
-Still waiting to hear back from you. [Ref: 7463],follow-up
-Still waiting to hear back from you.,follow-up
-Any updates on the ticket I submitted? [Ref: 3591],follow-up
-Can you reset my password?,request
-My credit card is expiring soon.,payment
-Is there a free trial available? [Ref: 1850],enquiry
-The app keeps crashing on startup.,complaint
-Please send me the invoice for last month. [Ref: 2280],request
-The payment failed due to insufficient funds.,payment
-Still waiting to hear back from you. [Ref: 3526],follow-up
-The app keeps crashing on startup.,complaint
-My credit card is expiring soon. [Ref: 8007],payment
-The app keeps crashing on startup.,complaint
-When can I expect a resolution? [Ref: 4279],follow-up
-I would like to request a feature. [Ref: 3940],request
-When can I expect a resolution? [Ref: 7260],follow-up
-I just paid my bill online. [Ref: 6900],payment
-What are the features of the premium plan? [Ref: 2371],enquiry
-I would like to request a feature.,request
-When can I expect a resolution? [Ref: 2457],follow-up
-Is there a free trial available? [Ref: 8466],enquiry
-This software is full of bugs.,complaint
-Can you reset my password?,request
-Still waiting to hear back from you.,follow-up
-This software is full of bugs. [Ref: 7971],complaint
-How does the integration work?,enquiry
-Still waiting to hear back from you.,follow-up
-Could you update my billing address? [Ref: 4854],request
-How does the integration work? [Ref: 2915],enquiry
-The app keeps crashing on startup.,complaint
-I need an extension on my trial period.,request
-When can I expect a resolution? [Ref: 5146],follow-up
-Where can I find the documentation?,enquiry
-Do you offer discounts for students? [Ref: 6044],enquiry
-Please cancel my subscription.,request
-The app keeps crashing on startup.,complaint
-Is there a free trial available? [Ref: 2145],enquiry
-The app keeps crashing on startup. [Ref: 1497],complaint
-I'm very disappointed with the recent update. [Ref: 1001],complaint
-How can I update my payment method? [Ref: 6076],payment
-Please send me the invoice for last month.,request
-Is there a free trial available?,enquiry
-How can I update my payment method? [Ref: 8833],payment
-What are the features of the premium plan? [Ref: 6996],enquiry
-How does the integration work?,enquiry
-My account was charged twice by mistake.,complaint
-When can I expect a resolution? [Ref: 8606],follow-up
-The service is completely down for me. [Ref: 4289],complaint
-The service is completely down for me. [Ref: 9941],complaint
-I just paid my bill online. [Ref: 5029],payment
-My credit card is expiring soon. [Ref: 1139],payment
-Just checking in on my previous email.,follow-up
+I'm very disappointed with the recent update.,complaint
+Just checking in on my previous email. [Ref: 9061],follow-up
 Has my recent payment been processed?,payment
-What are the features of the premium plan?,enquiry
 Any updates on the ticket I submitted?,follow-up
-Is there a free trial available?,enquiry
-I'm very disappointed with the recent update. [Ref: 5326],complaint
-Any updates on the ticket I submitted? [Ref: 8718],follow-up
-Can you tell me more about your pricing? [Ref: 9436],enquiry
-Could you update my billing address?,request
-Did you receive my last message? [Ref: 5126],follow-up
-Still waiting to hear back from you.,follow-up
-Still waiting to hear back from you. [Ref: 7088],follow-up
-Can you reset my password?,request
-Could you update my billing address? [Ref: 9668],request
-I would like to request a feature. [Ref: 8030],request
-The app keeps crashing on startup. [Ref: 5659],complaint
-Can you tell me more about your pricing?,enquiry
-The service is completely down for me.,complaint
-Can you reset my password?,request
-Has my recent payment been processed? [Ref: 7823],payment
-Please send me the invoice for last month.,request
-This software is full of bugs. [Ref: 9414],complaint
-What are the features of the premium plan? [Ref: 5354],enquiry
-I am following up regarding the bug report.,follow-up
-The app keeps crashing on startup.,complaint
-Do you offer discounts for students? [Ref: 1545],enquiry
-Please send me the invoice for last month. [Ref: 1812],request
+I have been waiting for a response for days. [Ref: 5902],complaint
+Is there a free trial available? [Ref: 8751],enquiry
+Did you receive my last message? [Ref: 5240],follow-up
+Here is the receipt for the transaction.,payment
+When can I expect a resolution? [Ref: 1544],follow-up
+I need an extension on my trial period. [Ref: 5213],request
+How can I update my payment method? [Ref: 3953],payment
+I would like to request a feature.,request
+I just paid my bill online. [Ref: 4359],payment
+How can I update my payment method?,payment
+Can you reset my password? [Ref: 5489],request
+My account was charged twice by mistake.,complaint
+I'm very disappointed with the recent update.,complaint
 Where can I find the documentation?,enquiry
-How can I update my payment method? [Ref: 1530],payment
-Just checking in on my previous email. [Ref: 7815],follow-up
+Still waiting to hear back from you. [Ref: 4978],follow-up
+My account was charged twice by mistake. [Ref: 5418],complaint
+Can you reset my password? [Ref: 8664],request
+The app keeps crashing on startup.,complaint
+Here is the receipt for the transaction. [Ref: 3677],payment
+Has my recent payment been processed? [Ref: 8347],payment
+Just checking in on my previous email.,follow-up
+My account was charged twice by mistake. [Ref: 6812],complaint
+The service is completely down for me.,complaint
+How can I update my payment method? [Ref: 2814],payment
+Is there a free trial available? [Ref: 3685],enquiry
+I'm very disappointed with the recent update. [Ref: 6077],complaint
+I am following up regarding the bug report. [Ref: 2357],follow-up
+Here is the receipt for the transaction.,payment
+The service is completely down for me. [Ref: 1674],complaint
+The service is completely down for me. [Ref: 6688],complaint
+How can I update my payment method?,payment
+Can you reset my password? [Ref: 3672],request
+Did you receive my last message?,follow-up
+Where can I find the documentation?,enquiry
+Can you reset my password? [Ref: 7971],request
+Could you update my billing address?,request
+Still waiting to hear back from you.,follow-up
+Is there a free trial available?,enquiry
+Here is the receipt for the transaction. [Ref: 6056],payment
+My credit card is expiring soon.,payment
+Just checking in on my previous email. [Ref: 8407],follow-up
+Please cancel my subscription. [Ref: 6635],request
+How does the integration work?,enquiry
+Has my recent payment been processed?,payment
+The payment failed due to insufficient funds.,payment
+I'm very disappointed with the recent update. [Ref: 5411],complaint
+This software is full of bugs. [Ref: 8341],complaint
+I need an extension on my trial period. [Ref: 6626],request
+Where can I find the documentation?,enquiry
+The payment failed due to insufficient funds.,payment
+I would like to request a feature. [Ref: 6565],request
+When can I expect a resolution? [Ref: 2732],follow-up
+This software is full of bugs. [Ref: 2540],complaint
+This software is full of bugs.,complaint
+Do you offer discounts for students?,enquiry
+The app keeps crashing on startup.,complaint
+I would like to request a feature. [Ref: 8489],request
+How can I update my payment method?,payment
+I'm very disappointed with the recent update.,complaint
+When can I expect a resolution?,follow-up
+I have been waiting for a response for days.,complaint
+This software is full of bugs. [Ref: 8818],complaint
+Still waiting to hear back from you. [Ref: 3263],follow-up
+Just checking in on my previous email. [Ref: 8096],follow-up
+Any updates on the ticket I submitted? [Ref: 5947],follow-up
+Do you offer discounts for students?,enquiry
+I would like to request a feature.,request
+How does the integration work?,enquiry
+Still waiting to hear back from you. [Ref: 4509],follow-up
+Please cancel my subscription. [Ref: 7688],request
+What are the features of the premium plan?,enquiry
+I would like to request a feature.,request
+Could you update my billing address?,request
+Please send me the invoice for last month.,request
+Still waiting to hear back from you. [Ref: 3943],follow-up
+When can I expect a resolution?,follow-up
+Do you offer discounts for students?,enquiry
+I need an extension on my trial period.,request
+Could you update my billing address? [Ref: 3746],request
+How can I update my payment method? [Ref: 6685],payment
+Did you receive my last message?,follow-up
 Can you tell me more about your pricing?,enquiry
-Could you update my billing address? [Ref: 4095],request
-Here is the receipt for the transaction. [Ref: 2660],payment
-Can you tell me more about your pricing?,enquiry
+Still waiting to hear back from you.,follow-up
+Just checking in on my previous email. [Ref: 8739],follow-up
+Can you reset my password? [Ref: 7689],request
+The payment failed due to insufficient funds.,payment
+Still waiting to hear back from you.,follow-up

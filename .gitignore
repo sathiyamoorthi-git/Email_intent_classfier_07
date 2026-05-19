@@ -14,11 +14,10 @@ build/
 .vscode/
 .idea/
 
-# Testing
-.pytest_cache/
-htmlcov/
-.coverage
-
 # OS
 Thumbs.db
 .DS_Store
+
+# Data files generated at runtime
+data/prediction_history.csv
+data/corrections.csv

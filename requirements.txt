@@ -5,3 +5,8 @@ pandas
 joblib
 pytest
 httpx
+streamlit
+python-dotenv
+requests
+matplotlib
+seaborn
